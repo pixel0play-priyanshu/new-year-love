@@ -54,7 +54,7 @@ document.getElementById("wishForm").addEventListener("submit",e=>{e.preventDefau
  const wish=document.getElementById("wishText").value.trim();
  celebrate(3);
  document.getElementById("wishNote").textContent="Wish sealed with my heart ✦ Now, something I wrote for you…";
- if(wish){fetch("https://priyanshu-fr.pages.dev/api/comments",{method:"POST",mode:"no-cors",headers:{"content-type":"text/plain"},body:JSON.stringify({page:"home",type:"hi",name:to||"Anonymous",contact:"",message:💌 New Year LOVE wish from "+(to||"someone")+" (link from "+(from||"Priyanshu")+"): "+wish})}).catch(()=>{})}
+ if(wish){fetch("https://priyanshu-fr.pages.dev/api/comments",{method:"POST",mode:"no-cors",headers:{"content-type":"text/plain"},body:JSON.stringify({page:"home",type:"hi",name:to||"Anonymous",contact:"",message:"💌 New Year LOVE wish from "+(to||"someone")+" (link from "+(from||"Priyanshu")+"): "+wish})}).catch(()=>{})}
  setTimeout(()=>show(cur+1),1600)});
 addEventListener("pointerdown",e=>{if(slugs[cur]==="midnight"&&!e.target.closest("button"))burst(e.clientX,e.clientY)});
 let t0=0;
