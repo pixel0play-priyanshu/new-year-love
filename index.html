@@ -12,14 +12,14 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4"><style>body:not(.ready) .slide{transition:none}</style>
+<link rel="stylesheet" href="style.css?v=6"><style>body:not(.ready) .slide{transition:none}</style>
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
 <div class="aurora a1" aria-hidden="true"></div><div class="aurora a2" aria-hidden="true"></div>
 <div class="vignette" aria-hidden="true"></div>
 <header>
-  <div class="brand"><span aria-hidden="true">✦</span><div><strong>for you, always</strong><small>A New Year love letter</small></div></div>
+  <div class="brand"><span aria-hidden="true">✦</span><div><strong>For you, my person. ♡</strong><small>A New Year love letter</small></div></div>
   <div class="actions">
     <button id="shareBtn" class="pill-btn" aria-label="Share this greeting">Share ↗</button>
     <button id="musicToggle" class="pill-btn" aria-label="Play music"><span aria-hidden="true">♫</span> <span id="musicLabel">Play music</span></button>
@@ -30,67 +30,158 @@
 
   <section class="slide active" data-scene="welcome" aria-label="Welcome">
     <div class="art cal-art" aria-hidden="true"><div class="moon"></div><div class="calendar" id="calendar"><div class="cal-shadow"></div><div class="cal-stack"></div><div class="cal-page cal-january"><div class="cal-rings"><i></i><i></i><i></i><i></i></div><div class="cal-band">January</div><div class="cal-holes"><i></i><i></i><i></i><i></i></div><div class="cal-day gold">1</div><div class="cal-sub">2027 ✨</div><div class="cal-dots"><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span></div>
-    <div class="copy"><p class="eyebrow">BEFORE THE YEAR TURNS, ONE THING</p>
-      <h1>Hey, <em class="toName">you</em>.</h1>
-      <p class="lead">Of everything this year gave me, you are the part I want to carry into every year after it. So I made this — only for you.</p>
-      <button class="primary next">Come closer <span aria-hidden="true">↗</span></button></div>
+    <div class="copy"><p class="eyebrow">BEFORE WE TURN THE PAGE...</p>
+      <h1>Hey, <em>my person</em>. ♡</h1>
+      <div class="letter scroll-copy" tabindex="0" role="region" aria-label="Scrollable beginning">
+        <p>Before the clock tells us that another year has begun...<br>before the world gets loud with celebrations, wishes and fireworks...</p>
+        <p>Can I have a little moment with you?</p>
+        <p>Just you.<br>Just me.<br>And everything my heart has been wanting to tell you.</p>
+        <p>It's funny how a year can be filled with so many people, places and moments...<br>yet somehow, when I think about mine, my heart keeps coming back to you.</p>
+        <p>Your name.<br>Your little habits.<br>The way you make ordinary moments feel different.</p>
+        <p>And the beautiful, almost unbelievable fact that somewhere along the way...<br>life gave me someone like you to love.</p>
+        <p>So before this year becomes a memory...<br>let me give you something made entirely for you.</p>
+        <p>Because one day, this year will just be a story we tell.<br>And I never want you to wonder, even for a second, whether you were loved in it.</p>
+        <p>You were. Completely. Quietly. Every single day.</p>
+      </div>
+      <button class="primary next">Come, let me show you what's in my heart... <span aria-hidden="true">↗</span></button></div>
   </section>
 
   <section class="slide" data-scene="countdown" aria-label="Countdown to 2027">
-    <div class="copy wide"><p class="eyebrow">EVERY SECOND, TOWARDS US</p>
-      <h2 id="countTitle">Almost, my love<span class="dot">.</span></h2>
+    <div class="copy wide"><p class="eyebrow">LOOK AT US, ALMOST IN A NEW YEAR...</p>
+      <h2 id="countTitle">Here we are, love<span class="dot">.</span></h2>
       <div class="countdown" role="timer" aria-label="Time until New Year 2027">
         <div><strong id="cdD">--</strong><small>Days</small></div><span>:</span>
         <div><strong id="cdH">--</strong><small>Hours</small></div><span>:</span>
         <div><strong id="cdM">--</strong><small>Minutes</small></div><span>:</span>
         <div><strong id="cdS">--</strong><small>Seconds</small></div>
       </div>
-      <p class="message" id="countMsg">Every second is carrying me closer to another year of you — your laugh, your voice, your hand finding mine.</p>
-      <button class="text-btn next">Wish with me first <span aria-hidden="true">→</span></button></div>
+      <div class="letter scroll-copy" tabindex="0" role="region" aria-label="Scrollable countdown note">
+        <p>Standing at the edge of another year...<br>with so many memories behind us and so many unwritten ones ahead.</p>
+        <p>It's strange, isn't it?</p>
+        <p>Out of all the people we could have met,<br>all the conversations we could have missed,<br>all the different directions life could have taken...</p>
+        <p>somehow, our stories found each other.</p>
+        <p>And now there are little pieces of you in my days.</p>
+        <p>Things I want to tell you first.<br>Songs that remind me of you.<br>Random moments that make me think,<br>"You would have loved this."</p>
+        <p>I don't know what every day of our next year will look like.</p>
+        <p>But the thought of making more memories with you?<br>That's one of the things I look forward to most.</p>
+        <p>Of all the years I could live, I'm just grateful this one had you in it.<br>And if I get a say in it, I want every year after this one to have you too.</p>
+      </div>
+      <button class="text-btn next">Let's make a little wish together... <span aria-hidden="true">→</span></button></div>
   </section>
 
   <section class="slide" data-scene="wish" aria-label="Wish for us">
     <div class="art" aria-hidden="true"><div class="wish-orb">✦</div><i class="ring r1"></i><i class="ring r2"></i><i class="ring r3"></i></div>
-    <div class="copy"><p class="eyebrow">BEFORE THE CLOCK STRIKES TWELVE</p>
-      <h2>Wish for us<span class="dot">.</span></h2>
-      <p class="message">Close your eyes for a second. Picture us in 2027 — wherever we are, whatever it looks like — then whisper that picture here.</p>
-      <form id="wishForm" class="wish-box"><label class="sr-only" for="wishText">Your wish for 2027</label>
-      <textarea id="wishText" rows="3" maxlength="500" placeholder="Dear 2027, let us…"></textarea>
-      <p class="wish-privacy">your wish is never saved, only god reads it… ✦</p>
-      <button class="primary" id="wishBtn" type="submit">Seal it with my heart ✦</button></form>
+    <div class="copy"><p class="eyebrow">IF THE STARS ARE LISTENING TONIGHT...</p>
+      <h2>Close your eyes for a moment<span class="dot">.</span></h2>
+      <div class="letter scroll-copy wish-copy" tabindex="0" role="region" aria-label="Scrollable wish note">
+        <p>Imagine us at the end of 2027...<br>looking back at everything we've lived through.</p>
+        <p>What would you wish for us?</p>
+        <p>Maybe more laughter.<br>More little adventures.<br>More understanding on the difficult days.<br>More reasons to choose each other with kindness.<br>More memories that become our favourite stories.</p>
+        <p>Whatever your heart wishes for tonight...<br>I hope the new year gives us reasons to smile when we remember this moment.</p>
+        <p>And my little wish?</p>
+        <p>That we never become too busy to appreciate the beautiful thing we have.</p>
+        <p>That even on our busiest, hardest days, we still find our way back to each other — and choose us, again and again.</p>
+      </div>
+      <form id="wishForm" class="wish-box"><label class="wish-label" for="wishText">A little wish from your heart...</label>
+      <textarea id="wishText" rows="3" maxlength="500" placeholder="What do you wish for us in 2027?"></textarea>
+      <p class="wish-privacy">Some wishes are too precious to rush. Let this one belong to the quiet little moment we're sharing. ✦</p>
+      <button class="primary" id="wishBtn" type="submit">Send our little wish to the stars ✦</button></form>
       <p class="wish-note" id="wishNote" aria-live="polite"></p></div>
   </section>
 
   <section class="slide" data-scene="letter" aria-label="A note for the new year">
-    <div class="copy wide"><p class="eyebrow">WHAT I NEVER SAY ENOUGH</p>
+    <div class="copy wide"><p class="eyebrow">EVERYTHING MY HEART WANTS YOU TO KNOW...</p>
       <h2>Dear <em class="toName">you</em><span class="dot">,</span></h2>
-      <div class="letter" tabindex="0" role="region" aria-label="Scrollable New Year letter">
-        <p>Another year is ending, and if I'm honest, most of my favourite moments in it have your name quietly written across them.</p>
-        <p>Thank you for the late conversations, for laughing at jokes that weren't even funny, for making ordinary days feel like something I want to remember. You have a way of turning "just a day" into "that day, with you."</p>
-        <p>I don't know everything 2027 holds. I just know how I want to meet it — with you beside me, your hand in mine, choosing each other on the easy days and especially on the hard ones.</p>
-        <p>I hope this year is gentle with your heart. And I hope I get to be part of why you smile more than you cry, rest more than you worry, and feel loved more than you ever have to ask.</p>
-        <p>Whatever comes, I am yours — in this year, and in every one after it that will have me.</p>
-        <p>Happy New Year, my love. ❤️</p>
+      <div class="letter" tabindex="0" role="region" aria-label="Scrollable New Year love letter">
+        <p>There are so many ways to say I love you.</p>
+        <p>But sometimes I feel like those three words aren't quite enough for everything I mean when I say them to you.</p>
+        <p>Because loving you, to me, is also this:</p>
+        <p>It's wanting to tell you about something completely ordinary because somehow it's more interesting when I share it with you.</p>
+        <p>It's wondering how your day went and hoping something made you smile.</p>
+        <p>It's remembering the little things you tell me, even when you think they're insignificant.</p>
+        <p>It's seeing something beautiful and wishing I could share that moment with you.</p>
+        <p>It's caring about your dreams, your worries, your happiness and the things you haven't quite found words for yet.</p>
+        <p>And it's feeling grateful that I get to know the person behind the name everyone else knows.</p>
+        <p>You.</p>
+        <p>Not just the version of you that smiles for the world.<br>But the wonderfully human you.</p>
+        <p>The you with hopes.<br>The you with doubts.<br>The you who gets tired.<br>The you who gets excited about little things.<br>The you who is still figuring life out, just like the rest of us.</p>
+        <p>I love that you're a whole universe of thoughts and feelings and stories...<br>and that you've let me know a little part of that universe.</p>
+        <p>Thank you for being my person in the ways that you are.</p>
+        <p>Do you know what scares me sometimes?<br>Not losing an argument. Not a bad day.<br>It's the thought of a life where I never met you — where your laugh is just a sound I never got to hear, and your name means nothing to me.</p>
+        <p>I don't want that life. I want this one. The one where, out of everyone in this world, I get to love you.</p>
+        <p>You didn't just become part of my year, my person.<br>You became the part I protect. The part I pray stays. The part I'd choose again in every lifetime, without even thinking twice.</p>
+        <p>For the conversations that made time disappear.<br>For the silly little things that made us laugh.<br>For the moments we understood each other.<br>For the patience we found when things weren't easy.<br>For every little memory we've made, even the ones that seemed ordinary at the time.</p>
+        <p>I don't expect us to be perfect.</p>
+        <p>I don't expect every day to be beautiful, every conversation to be easy, or every moment to feel like a movie.</p>
+        <p>We're two real people with our own hearts, thoughts and imperfections.</p>
+        <p>But I hope we keep learning each other.<br>I hope we keep listening.<br>I hope we keep making room for honesty, tenderness and laughter.</p>
+        <p>And whenever life feels a little too loud...<br>I hope we can still find quiet moments of understanding together.</p>
+        <p>If I could wrap my New Year wishes around you tonight, they would sound something like this:</p>
+        <p>May your heart feel lighter.<br>May your dreams find their way into the world.<br>May you never feel like you have to earn your worth.<br>May you have people who listen when you're quiet and understand when you're struggling.<br>May you laugh freely, rest without guilt and find happiness in places you never expected.</p>
+        <p>And may we give each other many more reasons to smile.</p>
+        <p>I don't need to know exactly what our future looks like to appreciate what we have today.</p>
+        <p>But I won't pretend I don't love imagining little pieces of it.</p>
+        <p>More conversations.<br>More inside jokes.<br>More songs to associate with each other.<br>More moments where we look back and say,<br>"Remember when...?"</p>
+        <p>More of the little things that become ours.</p>
+        <p>So tonight, as the year changes, I want you to know this:</p>
+        <p>You are not just someone I love.<br>You are someone I care about deeply.<br>Someone whose happiness matters to me.<br>Someone whose existence has made my world feel a little warmer.</p>
+        <p>And whatever this next chapter brings...<br>I want the love I give you to feel like kindness, respect, honesty and a place where you can be yourself.</p>
+        <p>So here's my promise, not a grand one — a real one:</p>
+        <p>I will listen when you're quiet, not just when you speak.<br>I will hold your hand a little tighter on the days you're falling apart.<br>I will remind you that you're enough on the days you forget.<br>And I will never let you go to sleep wondering if you matter to me.</p>
+        <p>You do. More than these words, more than this whole little website, could ever hold.</p>
+        <p>If tears ever come, let them come knowing someone loves you this much.<br>And if smiles come, I hope I'm somewhere in the reason why.</p>
+        <p>Thank you for being part of my year.<br>Thank you for being part of my heart.</p>
+        <p>Thank you for choosing me too — on ordinary days, in small ways, without even realising how much it meant.</p>
+        <p>Happy New Year, <span class="toName">you</span>. ❤️</p>
       </div>
-      <p class="signature">Forever yours,<br><strong class="fromName">Priyanshu</strong></p>
-      <button class="text-btn next">Now, look at the sky with me <span aria-hidden="true">→</span></button></div>
+      <p class="signature">With so much love,<br><strong class="fromName">Priyanshu</strong></p>
+      <button class="text-btn next">Wait... I have one more thing to say <span aria-hidden="true">→</span></button></div>
   </section>
 
   <section class="slide" data-scene="midnight" aria-label="Happy New Year">
-    <div class="copy wide"><p class="eyebrow">THE CLOCK STRIKES TWELVE</p>
-      <h2 class="big">Happy New Year<br><em>2027</em><span class="dot">.</span></h2>
-      <p class="message">A new year, and still you — the best part of every one of them. Tap anywhere, my love. Tonight the whole sky is ours.</p>
-      <button class="primary" id="burstBtn">Light it up for us ✦</button>
-      <button class="text-btn next">One last thing <span aria-hidden="true">→</span></button></div>
+    <div class="copy wide"><p class="eyebrow">AND SUDDENLY, IT'S A WHOLE NEW YEAR...</p>
+      <h2 class="big">Happy New Year,<br><em class="toName">you</em>. ❤️</h2>
+      <div class="letter scroll-copy" tabindex="0" role="region" aria-label="Scrollable midnight note">
+        <p>Look at us.</p>
+        <p>Another year has passed...<br>and here we are, sharing this little moment as a new one begins.</p>
+        <p>Somewhere, people are counting down.<br>Somewhere, fireworks are lighting up the sky.<br>Somewhere, people are holding close the ones who mean something to them.</p>
+        <p>And right here, in this little corner of the world...<br>I get to wish you a year full of beautiful things.</p>
+        <p>A year of new memories.<br>Of spontaneous laughter.<br>Of conversations that stretch longer than we intended.<br>Of little surprises.<br>Of growth.<br>Of the kind of happiness that feels genuine and quiet and yours.</p>
+        <p>And I hope we get to create some of those beautiful memories together.</p>
+        <p>So here's to you.<br>Here's to me.<br>Here's to the little world we build whenever we share a moment.</p>
+        <p>Here's to us. ♡</p>
+        <p>Whatever this year brings, I don't want to face it without you.<br>Stay. Laugh with me. Grow with me. Let me love you through all of it.</p>
+        <p>Tap anywhere. Let's give our little New Year its own sky full of stars. ✨</p>
+      </div>
+      <button class="primary" id="burstBtn">Let's light up the sky together <span aria-hidden="true">↗</span></button>
+      <button class="text-btn next">One more little moment... <span aria-hidden="true">→</span></button></div>
   </section>
 
   <section class="slide" data-scene="finale" aria-label="Final wish">
     <div class="art" aria-hidden="true"><div class="heart-orb" aria-hidden="true"><svg viewBox="0 0 100 92"><defs><radialGradient id="hg" cx="35%" cy="28%" r="80%"><stop offset="0%" stop-color="#ffb3c7"/><stop offset="45%" stop-color="#ff4d6d"/><stop offset="100%" stop-color="#c9184a"/></radialGradient></defs><path d="M50 84C22 62 6 44 6 27 6 12 17 4 29 4c9 0 17 5 21 13C54 9 62 4 71 4c12 0 23 8 23 23 0 17-16 35-44 57z" fill="url(#hg)"/><ellipse cx="32" cy="24" rx="11" ry="7" fill="rgba(255,255,255,.45)" transform="rotate(-24 32 24)"/></svg></div><span class="spark s1">✧</span><span class="spark s2">✦</span><span class="spark s3">✧</span></div>
-    <div class="copy"><p class="eyebrow">FROM MY HEART TO YOURS</p>
-      <h2>Stay mine<span class="dot">.</span></h2>
-      <p class="message">Take care of that heart of yours — it's my favourite place in the world. Here's to us, to 2027, and to every little wonder waiting for us in it.</p>
-      <p class="signature">All my love, always,<br><strong><span class="fromName">Priyanshu</span> ♡</strong></p>
-      <button class="primary" id="replayBtn">Fall for it again ↻</button></div>
+    <div class="copy"><p class="eyebrow">ONE LAST THING, MY PERSON...</p>
+      <h2>You mean a lot to me<span class="dot">.</span></h2>
+      <div class="letter scroll-copy" tabindex="0" role="region" aria-label="Scrollable ending">
+        <p>If you're reading this after all the fireworks and all the words...</p>
+        <p>I hope you can feel the love behind them.</p>
+        <p>Not the kind that needs grand promises every day.<br>Not the kind that expects you to be perfect.<br>Not the kind that only exists in beautiful moments.</p>
+        <p>But the kind that remembers the little things.<br>That cares about how you feel.<br>That wants to understand you.<br>That appreciates you as a person, not just as someone who makes life feel sweeter.</p>
+        <p>And sometimes, in the middle of everyday life, we forget to say these things properly.</p>
+        <p>So I made this little place on the internet for you.</p>
+        <p>A place you can revisit when you want to remember how someone felt about you at the beginning of 2027.</p>
+        <p>Maybe we'll read it together someday and laugh at how sentimental I was.<br>Maybe it'll become one of those tiny memories we keep.</p>
+        <p>Either way, I hope it reminds you that you were thought of with warmth.</p>
+        <p>You were appreciated.<br>You were cherished.<br>And you were loved.</p>
+        <p>And if you're crying a little right now...<br>good. Not because I wanted tears — because I wanted you to finally feel how deeply you are loved.</p>
+        <p>Please don't ever doubt it. Not on the days we're quiet. Not on the days we're tired. Not ever.</p>
+        <p>You are my person. My favourite hello. My hardest goodbye. My home in a person.</p>
+        <p>And I will keep choosing you — in this year, in the next, and in every little moment in between.</p>
+        <p>Thank you for being you, <span class="toName">you</span>.</p>
+        <p>Here's to everything we've shared.<br>Here's to everything we're still discovering.<br>And here's to the beautiful possibilities waiting for us.</p>
+        <p>Happy New Year, my person. ♡</p>
+      </div>
+      <p class="signature">With all my love,<br><strong class="fromName">Priyanshu</strong></p>
+      <button class="primary" id="replayBtn">Keep this little memory of us ↻</button></div>
   </section>
 
   <nav aria-label="Scene navigation">
@@ -99,8 +190,8 @@
   </nav>
   <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
 </main>
-<footer><span>Made with all my heart</span><i aria-hidden="true"></i><span class="fromName">Priyanshu</span></footer>
+<footer><span>Made with love, for the person who makes my world a little warmer.</span><i aria-hidden="true"></i><span class="fromName">Priyanshu</span></footer>
 <div class="made-by" aria-label="Made by Priyanshu">made by Priyanshu</div>
 <audio id="bgMusic" src="assets/music.mp3" preload="auto" autoplay loop></audio>
-<script src="script.js?v=4" defer></script>
+<script src="script.js?v=6" defer></script>
 </body></html>

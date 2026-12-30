@@ -31,7 +31,6 @@ const pad=n=>String(n).padStart(2,"0");
 function tick(){let d=target-Date.now();
  if(d<=0){["cdD","cdH","cdM","cdS"].forEach(id=>document.getElementById(id).textContent="00");
   document.getElementById("countTitle").innerHTML="It's here<em>.</em> Happy 2027 ✨";
-  document.getElementById("countMsg").textContent="Another year of us has begun.";
   if(!tick.done){tick.done=true;celebrate(8)}return}
  const days=Math.floor(d/864e5),h=Math.floor(d/36e5)%24,m=Math.floor(d/6e4)%60,s=Math.floor(d/1e3)%60;
  cdD.textContent=pad(days);cdH.textContent=pad(h);cdM.textContent=pad(m);cdS.textContent=pad(s)}
@@ -53,7 +52,7 @@ document.getElementById("burstBtn").onclick=()=>celebrate(6);
 document.getElementById("wishForm").addEventListener("submit",e=>{e.preventDefault();
  const wish=document.getElementById("wishText").value.trim();
  celebrate(3);
- document.getElementById("wishNote").textContent="Wish sealed with my heart ✦ Now, something I wrote for you…";
+ document.getElementById("wishNote").textContent="Sent to the stars ✦ Now, something I wrote for you…";
  if(wish){fetch("https://priyanshu-fr.pages.dev/api/comments",{method:"POST",mode:"no-cors",headers:{"content-type":"text/plain"},body:JSON.stringify({page:"home",type:"hi",name:to||"Anonymous",contact:"",message:"💌 New Year LOVE wish from "+(to||"someone")+" (link from "+(from||"Priyanshu")+"): "+wish})}).catch(()=>{})}
  setTimeout(()=>show(cur+1),1600)});
 addEventListener("pointerdown",e=>{if(slugs[cur]==="midnight"&&!e.target.closest("button"))burst(e.clientX,e.clientY)});

@@ -304,3 +304,30 @@ h1,h2{overflow-wrap:break-word}
 
 .heart-orb{width:52%;aspect-ratio:1;display:grid;place-items:center;animation:float 6s ease-in-out infinite;filter:drop-shadow(0 0 46px rgba(255,77,109,.55))}
 .heart-orb svg{width:100%;height:auto;display:block}
+
+/* ===== v11: long copy scroll regions, CTA always visible ===== */
+.slide .copy{height:100%;justify-content:center}
+.scroll-copy{flex:1 1 auto;min-height:70px;width:100%;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+[data-scene="welcome"] .art,[data-scene="finale"] .art{width:min(190px,44vw,24svh)}
+[data-scene="welcome"] h1,[data-scene="finale"] h2{font-size:clamp(32px,8.5vw,60px)}
+[data-scene="countdown"] h2{font-size:clamp(30px,8vw,60px)}
+[data-scene="wish"] h2{font-size:clamp(26px,7.5vw,48px)}
+[data-scene="midnight"] h2.big{font-size:clamp(32px,8.5vw,72px)}
+[data-scene="wish"] .wish-copy{flex:0 1 auto;max-height:24svh;text-align:left;font-size:13.5px;padding:14px 18px}
+.wish-label{font-size:13px;letter-spacing:.08em;color:#ffe9b8;font-weight:600}
+.signature{font-size:clamp(13px,3.6vw,16px);text-align:center}
+@media(max-width:640px){
+ [data-scene="welcome"] .art,[data-scene="finale"] .art{width:min(140px,38vw,19svh)}
+ .scroll-copy{padding:16px 18px;font-size:14.5px;line-height:1.6}
+ footer{font-size:8px;letter-spacing:.05em}
+ .brand strong{white-space:normal;font-size:11px;line-height:1.25;max-width:32vw}
+ .primary,.text-btn{max-width:calc(100% - 92px);font-size:14px}
+ .primary{padding:13px 16px}
+ .text-btn{text-align:center;line-height:1.35}
+}
+@media(min-width:1024px) and (min-height:640px){
+ [data-scene="welcome"],[data-scene="finale"]{grid-template-columns:auto minmax(0,600px)}
+ [data-scene="welcome"] .art,[data-scene="finale"] .art{width:min(360px,32vw,48svh)}
+ .scroll-copy{max-height:min(52svh,560px)}
+}
+@media(max-width:640px){footer{font-size:7px;letter-spacing:.02em;gap:6px;padding:0 6px}footer i{width:12px}}
