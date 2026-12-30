@@ -268,3 +268,36 @@ nav button{width:40px;height:40px;font-size:16px}
  h1,h2{font-size:92px}.lead,.message{font-size:21px}
  [data-scene="welcome"] .art{width:min(500px,36vw,58svh)}
 }
+
+/* ===== v10: tap-state mask fix, no double-tap zoom, responsive hardening ===== */
+/* Root cause: no tap-highlight/appearance reset, so mobile browsers painted
+   their default translucent tap mask + stuck :hover over the gold button,
+   and the gold focus outline read as a transparent border after tapping. */
+html{touch-action:manipulation;-webkit-text-size-adjust:100%}
+body{touch-action:manipulation;overscroll-behavior:none}
+#sky{pointer-events:none}
+button{-webkit-tap-highlight-color:transparent;-webkit-appearance:none;appearance:none;touch-action:manipulation;user-select:none;-webkit-user-select:none;font:inherit}
+button:focus:not(:focus-visible){outline:none}
+.primary,.text-btn,.pill-btn,nav button{opacity:1;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.primary{background:linear-gradient(135deg,#e8c476,#c9973f);color:#1a1405;max-width:100%;white-space:normal;text-align:center;min-height:48px;transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.primary:active{transform:scale(.97);filter:brightness(1.06);background:linear-gradient(135deg,#e8c476,#c9973f);color:#1a1405;opacity:1;box-shadow:0 6px 20px rgba(201,151,63,.4)}
+.text-btn:active{color:#ffe9b8;opacity:1}
+.pill-btn:active,nav button:active{background:rgba(255,255,255,.18);opacity:1}
+@media(hover:none){.primary:hover{transform:none}.pill-btn:hover{background:rgba(255,255,255,.07)}}
+@media(hover:hover){.primary:hover{transform:translateY(-2px)}}
+/* Keep every scene inside safe areas on any ratio */
+.slide{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+.copy,.copy.wide{min-width:0}
+h1,h2{overflow-wrap:break-word}
+@media(max-width:340px){.brand strong{font-size:11px}.pill-btn{padding:7px 8px;font-size:11px}.actions{gap:5px}header{padding-inline:10px}.primary{padding:13px 18px;font-size:14px}}
+@media(max-height:560px){
+ :root{--top:52px;--bot:40px}
+ .slide{inset:var(--top) 16px var(--bot)}
+ h2.big{font-size:clamp(30px,11svh,52px)}
+ .primary{min-height:42px;padding:11px 22px}
+ .copy{gap:7px}.lead,.message{font-size:13.5px}
+ nav{bottom:44px}nav button{width:38px;height:38px}
+ [data-scene="letter"] .letter{min-height:60px}
+}
+@media(max-height:430px){.eyebrow{display:none}.art{display:none}[data-scene="wish"] .art{display:none}h1,h2{font-size:clamp(24px,9svh,40px)}}
+@media(min-width:641px) and (max-height:640px){h1,h2{font-size:clamp(34px,8svh,56px)}h2.big{font-size:clamp(40px,10svh,72px)}.art{width:min(240px,36vw,40svh)}}

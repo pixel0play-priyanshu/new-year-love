@@ -106,3 +106,6 @@ if(cal&&!reduced){
  addEventListener("deviceorientation",e=>{if(slugs[cur]!=="welcome"||e.gamma==null)return;
   tilt(Math.max(-.5,Math.min(.5,e.gamma/60)),Math.max(-.5,Math.min(.5,(e.beta-45)/60)))},{passive:true});
 }
+
+/* No double-tap zoom on the stage/buttons (pinch zoom stays available) */
+addEventListener("dblclick",e=>{if(!e.target.closest("textarea,input"))e.preventDefault()});
