@@ -304,3 +304,7 @@ h1,h2{overflow-wrap:break-word}
 
 .heart-orb{width:52%;aspect-ratio:1;display:grid;place-items:center;animation:float 6s ease-in-out infinite;filter:drop-shadow(0 0 46px rgba(255,77,109,.55))}
 .heart-orb svg{width:100%;height:auto;display:block}
+
+/* letter scene title */
+h2.letter-title{font-size:clamp(26px,6vw,44px);text-wrap:balance}
+.letter p strong{color:#ffe9b8;font-weight:600}
