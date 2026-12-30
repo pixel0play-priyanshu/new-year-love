@@ -309,4 +309,3 @@ h1,h2{overflow-wrap:break-word}
 h2.letter-title{font-size:clamp(26px,6vw,44px);text-wrap:balance}
 .letter p strong{color:#ffe9b8;font-weight:600}
 
-.love-quote{font:italic 500 17px/1.35 "Pinyon Script","Segoe Script",cursive;color:rgba(255,205,220,.62);margin:10px auto 2px;max-width:34ch;text-align:center}
