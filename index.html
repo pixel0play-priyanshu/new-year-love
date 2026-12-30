@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://priyanshu-fr.pages.dev; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0512">
+<title>Happy New Year 2027, my love — For You</title>
+<meta name="description" content="A personalised New Year 2027 love letter with countdown, fireworks and a wish, made only for you.">
+<meta property="og:title" content="Happy New Year 2027 ✨"><meta property="og:description" content="Someone who thinks of you made this. Open it slowly.">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1"><style>body:not(.ready) .slide{transition:none}</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="aurora a1" aria-hidden="true"></div><div class="aurora a2" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<header>
+  <div class="brand"><span aria-hidden="true">✦</span><div><strong>for you, always</strong><small>A New Year love letter</small></div></div>
+  <div class="actions">
+    <button id="shareBtn" class="pill-btn" aria-label="Share this greeting">Share ↗</button>
+    <button id="musicToggle" class="pill-btn" aria-label="Play music"><span aria-hidden="true">♫</span> <span id="musicLabel">Play music</span></button>
+  </div>
+</header>
+<main id="stage">
+  <div class="counter" aria-live="polite"><span id="cur">01</span><i></i><span>06</span><small>Scenes</small></div>
+
+  <section class="slide active" data-scene="welcome" aria-label="Welcome">
+    <div class="art cal-art" aria-hidden="true"><div class="moon"></div><div class="calendar" id="calendar"><div class="cal-shadow"></div><div class="cal-stack"></div><div class="cal-page cal-january"><div class="cal-rings"><i></i><i></i><i></i><i></i></div><div class="cal-band">January</div><div class="cal-holes"><i></i><i></i><i></i><i></i></div><div class="cal-day gold">1</div><div class="cal-sub">2027 ✨</div><div class="cal-dots"><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span></div>
+    <div class="copy"><p class="eyebrow">BEFORE THE YEAR TURNS, ONE THING</p>
+      <h1>Hey, <em class="toName">you</em>.</h1>
+      <p class="lead">Of everything this year gave me, you are the part I want to carry into every year after it. So I made this — only for you.</p>
+      <button class="primary next">Come closer <span aria-hidden="true">↗</span></button></div>
+  </section>
+
+  <section class="slide" data-scene="countdown" aria-label="Countdown to 2027">
+    <div class="copy wide"><p class="eyebrow">EVERY SECOND, TOWARDS US</p>
+      <h2 id="countTitle">Almost, my love<span class="dot">.</span></h2>
+      <div class="countdown" role="timer" aria-label="Time until New Year 2027">
+        <div><strong id="cdD">--</strong><small>Days</small></div><span>:</span>
+        <div><strong id="cdH">--</strong><small>Hours</small></div><span>:</span>
+        <div><strong id="cdM">--</strong><small>Minutes</small></div><span>:</span>
+        <div><strong id="cdS">--</strong><small>Seconds</small></div>
+      </div>
+      <p class="message" id="countMsg">Every second is carrying me closer to another year of you — your laugh, your voice, your hand finding mine.</p>
+      <button class="text-btn next">Wish with me first <span aria-hidden="true">→</span></button></div>
+  </section>
+
+  <section class="slide" data-scene="wish" aria-label="Wish for us">
+    <div class="art" aria-hidden="true"><div class="wish-orb">✦</div><i class="ring r1"></i><i class="ring r2"></i><i class="ring r3"></i></div>
+    <div class="copy"><p class="eyebrow">BEFORE THE CLOCK STRIKES TWELVE</p>
+      <h2>Wish for us<span class="dot">.</span></h2>
+      <p class="message">Close your eyes for a second. Picture us in 2027 — wherever we are, whatever it looks like — then whisper that picture here.</p>
+      <form id="wishForm" class="wish-box"><label class="sr-only" for="wishText">Your wish for 2027</label>
+      <textarea id="wishText" rows="3" maxlength="500" placeholder="Dear 2027, let us…"></textarea>
+      <p class="wish-privacy">your wish is never saved, only god reads it… ✦</p>
+      <button class="primary" id="wishBtn" type="submit">Seal it with my heart ✦</button></form>
+      <p class="wish-note" id="wishNote" aria-live="polite"></p></div>
+  </section>
+
+  <section class="slide" data-scene="letter" aria-label="A note for the new year">
+    <div class="copy wide"><p class="eyebrow">WHAT I NEVER SAY ENOUGH</p>
+      <h2>Dear <em class="toName">you</em><span class="dot">,</span></h2>
+      <div class="letter" tabindex="0" role="region" aria-label="Scrollable New Year letter">
+        <p>Another year is ending, and if I'm honest, most of my favourite moments in it have your name quietly written across them.</p>
+        <p>Thank you for the late conversations, for laughing at jokes that weren't even funny, for making ordinary days feel like something I want to remember. You have a way of turning "just a day" into "that day, with you."</p>
+        <p>I don't know everything 2027 holds. I just know how I want to meet it — with you beside me, your hand in mine, choosing each other on the easy days and especially on the hard ones.</p>
+        <p>I hope this year is gentle with your heart. And I hope I get to be part of why you smile more than you cry, rest more than you worry, and feel loved more than you ever have to ask.</p>
+        <p>Whatever comes, I am yours — in this year, and in every one after it that will have me.</p>
+        <p>Happy New Year, my love. ❤️</p>
+      </div>
+      <p class="signature">Forever yours,<br><strong class="fromName">Priyanshu</strong></p>
+      <button class="text-btn next">Now, look at the sky with me <span aria-hidden="true">→</span></button></div>
+  </section>
+
+  <section class="slide" data-scene="midnight" aria-label="Happy New Year">
+    <div class="copy wide"><p class="eyebrow">THE CLOCK STRIKES TWELVE</p>
+      <h2 class="big">Happy New Year<br><em>2027</em><span class="dot">.</span></h2>
+      <p class="message">A new year, and still you — the best part of every one of them. Tap anywhere, my love. Tonight the whole sky is ours.</p>
+      <button class="primary" id="burstBtn">Light it up for us ✦</button>
+      <button class="text-btn next">One last thing <span aria-hidden="true">→</span></button></div>
+  </section>
+
+  <section class="slide" data-scene="finale" aria-label="Final wish">
+    <div class="art" aria-hidden="true"><div class="orb small">✦</div><span class="spark s1">✧</span><span class="spark s2">✦</span><span class="spark s3">✧</span></div>
+    <div class="copy"><p class="eyebrow">FROM MY HEART TO YOURS</p>
+      <h2>Stay mine<span class="dot">.</span></h2>
+      <p class="message">Take care of that heart of yours — it's my favourite place in the world. Here's to us, to 2027, and to every little wonder waiting for us in it.</p>
+      <p class="signature">All my love, always,<br><strong><span class="fromName">Priyanshu</span> ♡</strong></p>
+      <button class="primary" id="replayBtn">Fall for it again ↻</button></div>
+  </section>
+
+  <nav aria-label="Scene navigation">
+    <button id="prevBtn" aria-label="Previous scene" disabled>←</button>
+    <button id="nextBtn" aria-label="Next scene">→</button>
+  </nav>
+  <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+</main>
+<footer><span>Made with all my heart</span><i aria-hidden="true"></i><span class="fromName">Priyanshu</span></footer>
+<div class="made-by" aria-label="Made by Priyanshu">made by Priyanshu</div>
+<audio id="bgMusic" src="assets/music.mp3" preload="auto" autoplay loop></audio>
+<script src="script.js?v=1" defer></script>
+</body></html>
